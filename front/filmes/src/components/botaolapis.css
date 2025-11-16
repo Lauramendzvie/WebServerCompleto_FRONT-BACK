@@ -1,0 +1,18 @@
+.botaoLapis{
+    position: relative;
+    z-index:9;
+    left: 5rem;
+    width: 80px;
+    height: 80px;
+    border: none;
+    border-radius: 50%;
+    background-color: #AA3BFB;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.lapis{
+    width: 50px;
+    height: 60px;
+}

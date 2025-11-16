@@ -1,0 +1,156 @@
+.jomhuria-regular {
+    font-family: "Jomhuria", serif;
+    font-weight: 400;
+    font-style: normal;
+}
+
+.modificacoesMain {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    width: 100%;
+    background: #3F0470;
+    background: linear-gradient(0deg, rgba(63, 4, 112, 1) 0%, rgba(28, 6, 60, 1) 93%);
+}
+
+.tituloPagina {
+    font-family: "Jomhuria", serif;
+    font-size: 10rem;
+    text-align: center;
+    height: 50px;
+}
+
+.elementos {
+    position: relative;
+    z-index: 5;
+    top: 80px;
+    width: 850px;
+    display: flex;
+}
+
+.iconClaquete {
+    position: relative;
+    z-index: 3;
+    right: 40px;
+    width: 250px;
+    height: 250px;
+    margin-right: 100px;
+}
+
+.containerIcon {
+    position: relative;
+    z-index: 4;
+    top: 80px;
+    padding: 50px;
+    width: 50px;
+    height: 50px;
+    background-color: #6E43AA;
+    border-radius: 50%;
+}
+
+.form {
+    position: relative;
+    z-index: 2;
+    background-color: #452276;
+    width: 800px;
+    height: 50rem;
+    padding-top: 100px;
+    padding-bottom: 50px;
+    border-radius: 100px;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    flex-direction: column;
+    margin-bottom: 100px;
+}
+
+.conjuntoLabelInp{
+    width: 650px;
+    display: flex;
+    flex-direction: column;
+}
+
+.organizar2{
+    width: 300px;
+    display: flex;
+    flex-direction: column;
+}
+
+.organizar3{
+    display: flex;
+    justify-content: space-around;
+}
+
+.label{
+    font-family: "Jomhuria", serif;
+    font-size: 35px;
+    text-align: left;
+    width: 621px;
+}
+
+.input{
+    width: 621px;
+    height: 40px;
+    background-color: #230948;
+    border: none;
+    border-radius: 10px;
+    padding-left: 10px;
+}
+
+.input1{
+    width: 300px;
+    height: 40px;
+    background-color: #230948;
+    border: none;
+    border-radius: 10px;
+    padding-left: 10px;
+}
+
+.calendario{
+    width: 621px;
+    display: flex;
+    justify-content: left;
+}
+
+.date{
+    width: 50px;
+    height: 50px;
+    margin-right: 20px;
+    background-color: #230948;
+    border: none;
+    border-radius: 5px;
+    padding-left: 10px;
+}
+
+.sinopse{
+    width: 621px;
+    height: 250px;
+    background-color: #230948;
+    border: none;
+    border-radius: 15px;
+    padding-left: 10px;
+}
+
+.botoesForm{
+    margin-top: 40px;
+}
+
+.cancelar{
+    padding-left: 20px;
+    padding-right: 20px;
+    border: none;
+    border-radius: 15px;
+    cursor: pointer;
+    background-color: #230948;
+    margin-right: 30px;
+}
+
+.botaoAdd{
+    padding-left: 20px;
+    padding-right: 20px;
+    border: none;
+    border-radius: 15px;
+    cursor: pointer;
+    background-color: #826BA4;
+}

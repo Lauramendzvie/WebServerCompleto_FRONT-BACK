@@ -1,0 +1,159 @@
+
+.paginaFilmeMari{
+    background: #1C063C;
+    background: linear-gradient(0deg, rgba(28, 6, 60, 1) 0%, rgba(51, 17, 98, 1) 93%);
+}
+
+.filme1 {
+    font-family: "Jomhuria", serif;
+    position: relative;
+    z-index: 9;
+    background-image: url(../../assets/fundoFilme.png);
+    background-size: cover;
+    background-position: center;
+    width: 100%;
+    height: 90vh;
+    padding-top: 30vh;
+    bottom: 10rem;
+}
+
+.tituloFilme1{
+    font-size: 8rem;
+    margin-left: 80px;
+    height: 110px;
+
+}
+
+.conjutoEstrelas {
+    width: 80%;
+    height: 20px;
+    display: flex;
+    justify-content: left;
+    align-items: center;
+    margin-left: 80px;
+}
+
+.bi-star-fill,
+.bi-star{
+    color: #CE9518;
+    margin-right: 3px;
+    width: 20px;
+    height: 20px;
+}
+
+.pontuacaoEstrelas{
+    font-size: 2.8rem;
+    margin-top: 10px;
+    margin-left: 5px;
+}
+
+.descricaoFilme1{
+    text-align: justify;
+    width: 50%;
+    font-size: 3rem;
+    margin-left: 80px;
+    margin-top: 20px;
+}
+
+.generoFilme1{
+    color: #F5ABFF;
+    font-size: 3rem;
+    margin-left: 80px;
+    margin-top: 20px;
+    height: 40px;
+    font-weight: 300;
+}
+
+.genero1{
+    color: #fff;
+    font-size: 3rem;
+    margin-left: 80px;
+}
+
+.botoes{
+    width: 50%;
+    height: 50px;
+    margin-left: 80px;
+    display: flex;
+    justify-content: left;
+    align-items: center;
+    margin-top: 30px;
+}
+
+.botaoAssistar{
+    width: 220px;
+    height: 50px;
+    font-size: 50px;
+    border-radius: 15px;
+    border: none;
+    background-color: #4E2587;
+    font-family: "Jomhuria", serif;
+    margin-right: 10px;
+}
+
+.botaoVerMais{
+    width: 220px;
+    height: 50px;
+    font-size: 50px;
+    border-radius: 15px;
+    border: none;
+    background-color: #826BA4;
+    font-family: "Jomhuria", serif;
+    
+}
+
+.continuarAssistindo{
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: left;
+    padding-bottom: 150px;
+}
+
+.blocoOrganizacao{
+    width: 60%;
+    display: flex;
+    margin-left: 100px;
+    margin-top: 100px;
+    
+}
+
+.capaParte{
+    height: 300px;
+    width: 60rem;
+}
+
+.infoParte{
+    margin-left: 50px;
+    font-family: "Jomhuria", serif;
+}
+
+.tituloParte{
+    font-size: 5rem;
+    font-family: "Jomhuria", serif;
+    color: #F5ABFF;
+}
+
+.descricaoParte{
+    font-size: 3rem;
+    font-family: "Jomhuria", serif;
+}
+
+.bloco10{
+    display: flex;
+}
+
+.duracao{
+    font-size: 2rem;
+}
+
+.botaoAssistir{
+    margin-left: 20px;
+    width: 350px;
+    font-size: 2.8rem;
+    font-family: "Jomhuria", serif;
+    background-color: #4E2587;
+    border: none;
+    border-radius: 20px;
+}
+

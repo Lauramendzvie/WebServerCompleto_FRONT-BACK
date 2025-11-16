@@ -1,0 +1,224 @@
+.modal-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.9);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 9999;
+    /* Garante que fique acima de tudo */
+    backdrop-filter: blur(5px);
+}
+
+.modal-content {
+    background-color: #1a0033;
+    /* Fundo roxo/escuro principal / color: white; width: 90%; max-width: 1200px; max-height: 90vh; border-radius: 12px; overflow-y: auto; / Permite scroll se o conteúdo for muito longo */
+    position: relative;
+    box-shadow: 0 0 50px rgba(0, 0, 0, 0.8);
+    animation: fadeIn 0.3s ease-out;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: scale(0.95);
+    }
+
+    to {
+        opacity: 1;
+        transform: scale(1);
+    }
+}
+
+
+.modal-backdrop {
+    width: 100%;
+    height: 350px;
+    background-size: cover;
+    background-position: center top;
+    position: relative;
+    z-index: 1;
+    overflow: hidden;
+}
+
+.modal-backdrop::after {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: linear-gradient(to top, #1a0033 0%, rgba(26, 0, 51, 0.5) 50%, rgba(26, 0, 51, 0.1) 100%);
+    opacity: 0.9;
+}
+
+.close-button {
+    position: absolute;
+    top: 15px;
+    right: 15px;
+    background: rgba(255, 255, 255, 0.2);
+    color: white;
+    border: none;
+    border-radius: 50%;
+    width: 40px;
+    height: 40px;
+    cursor: pointer;
+    font-size: 1.2rem;
+    z-index: 10;
+    transition: background-color 0.2s;
+}
+
+.close-button:hover {
+    background: rgba(255, 255, 255, 0.4);
+}
+
+.modal-body-container {
+    position: relative;
+    z-index: 5;
+    display: flex;
+    padding: 30px;
+    padding-top: 50px;
+}
+
+
+.modal-poster-area {
+    width: 220px;
+    flex-shrink: 0;
+    position: relative;
+    margin-top: -150px;
+    z-index: 10;
+}
+
+.modal-poster-img {
+    width: 100%;
+    height: auto;
+    border-radius: 8px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.6);
+}
+
+.star-icon {
+    position: absolute;
+    top: -15px;
+    right: -15px;
+    background: #FFD700;
+    border: none;
+    border-radius: 50%;
+    width: 45px;
+    height: 45px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 1.5rem;
+    cursor: pointer;
+}
+
+/* Detalhes */
+.modal-details {
+    margin-left: 40px;
+    flex-grow: 1;
+}
+
+.detail-title {
+    font-size: 2.5rem;
+    margin-bottom: 5px;
+    color: #F5ABFF;
+}
+
+.detail-rating-text {
+    font-size: 1.1rem;
+    margin-bottom: 20px;
+}
+
+.rating-value {
+    color: #ccc;
+    margin-left: 5px;
+}
+
+.detail-genres-label,
+.detail-languages-label {
+    font-size: 1rem;
+    color: #ccc;
+    margin-top: 15px;
+    margin-bottom: 5px;
+}
+
+.detail-genres-text {
+    font-weight: bold;
+    color: #F5ABFF;
+}
+
+.detail-description {
+    line-height: 1.6;
+    margin-bottom: 20px;
+}
+
+.language-badge {
+    display: inline-block;
+    padding: 8px 12px;
+    margin-right: 10px;
+    border: 1px solid #F5ABFF;
+    border-radius: 20px;
+    font-size: 0.9rem;
+    margin-top: 10px;
+    color: #F5ABFF;
+}
+
+.btn-assistir {
+    background-color: #5a2e99;
+    color: white;
+    border: none;
+    padding: 15px 40px;
+    border-radius: 30px;
+    font-size: 1.2rem;
+    cursor: pointer;
+    margin-top: 30px;
+    transition: background-color 0.2s, transform 0.1s;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+
+.btn-assistir:hover {
+    background-color: #7b46d0;
+    transform: translateY(-2px);
+}
+
+/* Footer do Modal */
+.modal-footer {
+    padding: 20px 30px;
+    border-top: 1px solid #333;
+    font-size: 0.8rem;
+    color: #aaa;
+    text-align: right;
+}
+
+/* Media Queries para responsividade */
+@media (max-width: 900px) {
+    .modal-body-container {
+        flex-direction: column;
+        padding: 20px;
+        padding-top: 100px;
+    }
+
+    .modal-poster-area {
+        width: 50%;
+        max-width: 200px;
+        margin: -100px auto 20px auto;
+        top: 0;
+    }
+
+    .modal-details {
+        margin-left: 0;
+        text-align: center;
+    }
+
+    .detail-title {
+        font-size: 2rem;
+    }
+
+    .detail-languages {
+        text-align: center;
+    }
+}

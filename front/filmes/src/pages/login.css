@@ -1,0 +1,97 @@
+.jomhuria-regular {
+    font-family: "Jomhuria", serif;
+    font-weight: 400;
+    font-style: normal;
+}
+
+.bodyLogin {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    position: relative;
+    z-index: 1;
+    min-height: 100vh;
+    height: 120vh;
+    background: #1C063C;
+    background: radial-gradient(circle, rgba(28, 6, 60, 1) 2%, rgba(134, 40, 206, 1) 14%, rgba(0, 0, 0, 1) 100%);
+}
+
+img{
+    width: 100%;
+    height: 100%;
+}
+
+.logoLogin{
+    position: relative;
+    z-index: 5;
+    top: 55px;
+    width: 100px;
+    height: 100px;
+}
+
+.formLogin{
+    position: relative;
+    z-index: 3;
+    font-family: "Jomhuria", serif;
+    width: 350px;
+    height: 550px;
+    background-color: #230948;
+    padding-left: 100px;
+    padding-right: 100px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50px;
+}
+
+.tituloLogin{
+    position: relative;
+    z-index: 4;
+    height: 90px;
+    font-size: 6rem;
+    margin: 0px;
+}
+
+.labelLogin{
+    font-size: 30px;
+    width: 100%;
+    text-align: left;
+}
+
+
+.inputLogin{
+    width: 100%;
+    height: 40px;
+    background-color: #826BA4;
+    border-radius: 10px;
+    border: none;
+    padding-left: 20px;
+    margin-bottom: 20px;
+}
+
+.botaoLogin{
+    font-family: "Jomhuria", serif;
+    font-size: 40px;
+    width: 50%;
+    height: 40px;
+    border-radius: 10px;
+    border: none;
+    background-color: #4E2587;
+    margin-top: 20px;
+    margin-bottom: 10px;
+}
+
+.linkCadastro{
+    width: 100%;
+    text-align: left;
+    font-size: 25px;
+    font-weight: 200;
+    margin: 0px;
+}
+
+a{
+    text-decoration: none;
+    color: #fff;
+}
